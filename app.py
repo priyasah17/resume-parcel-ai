@@ -219,6 +219,12 @@ label{color:#0b2545}
 .hero p,.hero h1{color:#fff!important}
 .stButton>button{background:linear-gradient(90deg,#0d9488,#0b2545);color:#fff!important;border:0;border-radius:12px;padding:.8rem;font-weight:700}
 div[data-testid="stMetric"]{background:#fff;padding:1rem;border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.stApp, .stApp p, .stApp span, .stApp label, .stApp li, .stApp div{color:#0b2545!important}
+.hero, .hero h1, .hero p, .hero span, .hero div{color:#fff!important}
+input,textarea,select{color:#0b2545!important;background:#fff!important}
+.stButton>button, .stButton>button p, .stButton>button span{color:#fff!important}
+div[data-testid="stFileUploader"] *{color:#0b2545!important}
+div[data-testid="stAlert"] *{color:#0b2545!important}
 </style>
 <div class="hero"><h1>📄 Resume Parcel AI</h1><p>AI-Powered Resume Screening & Job Matching — upload resumes, paste a job description, get ranked candidates with skill match.</p></div>
 """,unsafe_allow_html=True)
