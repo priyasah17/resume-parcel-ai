@@ -207,18 +207,22 @@ Requirements:
 
 # ---------------- STREAMLIT INTERFACE ----------------
 
-st.title("📄 Resume Parcel AI")
-st.subheader("AI-Powered Resume Screening & Job Matching")
-
-st.write(
-    "Upload resumes, enter a job description, and compare "
-    "candidate skills using AI."
-)
-
-st.info(
-    "AI-generated scores are estimates to support human review, "
-    "not automatic hiring decisions."
-)
+st.markdown("""
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+html,body,[class*="css"]{font-family:'Inter',sans-serif}
+.stApp{background:linear-gradient(180deg,#f4f7fa,#eef6f5)}
+.hero{background:linear-gradient(135deg,#0b2545,#0d9488);color:#fff;padding:2rem;border-radius:20px;margin-bottom:1.2rem;box-shadow:0 12px 30px rgba(11,37,69,.25)}
+.hero h1{margin:0;font-size:2.4rem}.hero p{color:#cdeee8;font-size:1.05rem}
+div[data-testid="stTextArea"] textarea,div[data-testid="stFileUploader"] section{background:#fff!important;color:#0b2545!important;border:2px solid #cbd5e1!important;border-radius:14px!important}
+label,p,span{color:#0b2545}
+.hero p,.hero h1{color:#fff!important}
+.stButton>button{background:linear-gradient(90deg,#0d9488,#0b2545);color:#fff;border:0;border-radius:12px;padding:.8rem;font-weight:700}
+div[data-testid="stMetric"]{background:#fff;padding:1rem;border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,.08)}
+</style>
+<div class="hero"><h1>📄 Resume Parcel AI</h1><p>AI-Powered Resume Screening & Job Matching — upload resumes, paste a job description, get ranked candidates with skill match.</p></div>
+""",unsafe_allow_html=True)
+st.info("AI-generated scores are estimates to support human review, not automatic hiring decisions.")
 
 job_description = st.text_area(
     "📋 Job Description",
