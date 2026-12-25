@@ -10,6 +10,8 @@ from pydantic import BaseModel, Field
 from pypdf import PdfReader
 from docx import Document
 
+from scoring import validate_score
+
 # ---------------- PAGE CONFIG ----------------
 
 st.set_page_config(
@@ -199,8 +201,7 @@ Requirements:
     data = call_json(prompt, "You are a careful technical recruiter.")
     result = MatchResult(**data)
 
-    if not 0 <= result.score <= 100:
-        raise ValueError("AI returned a score outside 0–100.")
+    validate_score(result.score)
 
     return result
 
