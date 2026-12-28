@@ -227,7 +227,7 @@ input,textarea,select{color:#0b2545!important;background:#fff!important}
 div[data-testid="stFileUploader"] *{color:#0b2545!important}
 div[data-testid="stAlert"] *{color:#0b2545!important}
 </style>
-<div class="hero"><h1>📄 Resume Parcel AI</h1><p>AI-Powered Resume Screening & Job Matching — upload resumes, paste a job description, get ranked candidates with skill match.</p></div>
+<div class="hero"><h1>📄 Resume Parcel AI</h1><p>AI-Powered Resume Screening & Job Matching — upload resumes, paste a job description, get ranked candidates with skill match.</p><p>Created by Priya Sah</p></div>
 """,unsafe_allow_html=True)
 st.info("AI-generated scores are estimates to support human review, not automatic hiring decisions.")
 
